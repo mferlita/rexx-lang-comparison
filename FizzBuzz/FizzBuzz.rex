@@ -5,8 +5,6 @@
 * Author: Matt Ferlita, 2026-12-31
 */
 
-
-
 do num = 1 to 100
    if num // 5 = 0 & num // 3 = 0 then
       say "FizzBuzz"
